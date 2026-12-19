@@ -5,5 +5,6 @@ public class Main {
         System.out.println("Price: " + price);
         System.out.println("VAT (double): " + vat);
         int roundedVat = (int) Math.round(vat);
+        System.out.println("Rounded VAT (int): " + roundedVat);
     }
 }
