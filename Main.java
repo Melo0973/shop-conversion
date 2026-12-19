@@ -4,5 +4,6 @@ public class Main {
         double vat = price * Shop.vatRate;
         System.out.println("Price: " + price);
         System.out.println("VAT (double): " + vat);
+        int roundedVat = (int) Math.round(vat);
     }
 }
